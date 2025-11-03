@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cadastro — Patas Felizes</title>
+  <link rel="icon" href="img/pata.jpg" type="image/png">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../CSS/style.css">
+</head>
+<body>
+  <header class="site-header" role="banner">
+    <div class="container">
+      <a href="index.html" class="logo"><img src="../img/pata.jpg" alt="logo Patas Felizes" width="80"></a>
+      <nav class="main-nav" role="navigation">
+        <ul>
+          <li><a href="index.html">Início</a></li>
+          <li><a href="projetos.html">Projetos</a></li>
+          <li><a href="cadastro.html" aria-current="page">Cadastro</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container" role="main">
+    <h1 id="form-title">Cadastro</h1>
+    <p id="form-desc">Preencha seus dados para se candidatar como voluntário, adotar ou apoiar nossas campanhas.</p>
+
+    <form id="cadastroForm" action="#" method="post" novalidate>
+      <fieldset>
+        <legend>Dados Pessoais</legend>
+        <label for="nome">Nome completo *</label>
+        <input type="text" id="nome" name="nome" required minlength="3">
+        <label for="email">E-mail *</label>
+        <input type="email" id="email" name="email" required>
+        <label for="cpf">CPF *</label>
+        <input type="text" id="cpf" name="cpf" required placeholder="000.000.000-00">
+        <label for="telefone">Telefone *</label>
+        <input type="tel" id="telefone" name="telefone" required placeholder="(83) 99999-9999">
+        <label for="dataNascimento">Data de nascimento *</label>
+        <input type="date" id="dataNascimento" name="dataNascimento" required max="2007-12-31">
+      </fieldset>
+
+      <fieldset>
+        <legend>Endereço</legend>
+        <label for="cep">CEP *</label>
+        <input type="text" id="cep" name="cep" required placeholder="00000-000">
+        <label for="endereco">Endereço *</label>
+        <input type="text" id="endereco" name="endereco" required>
+        <label for="cidade">Cidade *</label>
+        <input type="text" id="cidade" name="cidade" required>
+        <label for="estado">Estado *</label>
+        <select id="estado" name="estado" required>
+          <option value="">Selecione...</option>
+          <option>PB</option>
+          <option>PE</option>
+          <option>RN</option>
+          <option>CE</option>
+          <option>SP</option>
+        </select>
+      </fieldset>
+
+      <fieldset>
+        <legend>Interesse</legend>
+        <label for="interesse">Como você gostaria de ajudar?</label>
+        <select id="interesse" name="interesse" required>
+          <option value="">Selecione...</option>
+          <option value="voluntario">Quero ser voluntário</option>
+          <option value="adocao">Quero adotar um animal</option>
+          <option value="doacao">Quero fazer doações</option>
+        </select>
+        <label for="mensagem">Mensagem (opcional)</label>
+        <textarea id="mensagem" name="mensagem" rows="4" placeholder="Conte um pouco sobre você e seu interesse..."></textarea>
+      </fieldset>
+
+      <div class="form-buttons">
+        <button type="submit" class="btn">Enviar Cadastro</button>
+        <button type="reset" class="btn secondary">Limpar</button>
+      </div>
+    </form>
+  </main>
+
+  <footer class="site-footer" role="contentinfo">
+    <div class="container">
+      <p>&copy; <span id="ano"></span> Patas Felizes. Todos os direitos reservados.</p>
+    </div>
+  </footer>
+
+  <script type="module" src="js/cadastro.js"></script>
+</body>
+</html>
